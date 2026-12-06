@@ -12,7 +12,7 @@ Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
 10,Rihanna,"Saint Michael, Barbados",13.11806,-59.60306,Place
 11,Billie Eilish,Los Angeles,34.05,-118.25,Place
 12,Bruno Mars,Honolulu,21.3,-157.85,Place
-13,Kendrick Lamar,Compton,33.89667,-118.225,Place
+13,Kendrick Lamar,"Compton, California",33.89667,-118.225,Place
 14,Post Malone,"Syracuse, New York",43.04694,-76.14444,Place
 15,J Balvin,Medellín,6.23083,-75.59056,Place
 16,Future,Atlanta,33.74889,-84.39,Place
@@ -22,7 +22,7 @@ Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
 20,Juice WRLD,Chicago,41.88194,-87.62778,Place
 21,Chris Brown,"Tappahannock, Virginia",37.92222,-76.86306,Place
 22,Nicki Minaj,Port of Spain,10.667,-61.517,Place
-23,Lana Del Rey,"New York City, U.S.",40.7128,-74.0061,Place
+23,Lana Del Rey,Manhattan,40.7127,-74.0059,Place
 24,David Guetta,Paris,48.8567,2.3522,Place
 25,Dua Lipa,London,51.50722,-0.1275,Place
 26,Daddy Yankee,"San Juan, Puerto Rico",18.40639,-66.06389,Place
@@ -55,7 +55,7 @@ Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
 53,Young Thug,Atlanta,33.74889,-84.39,Place
 54,Farruko,"Bayamón, Puerto Rico",18.38,-66.16333,Place
 55,Shawn Mendes,Toronto,43.6525,-79.38167,Place
-56,Harry Styles,Worcestershire,52.2,-2.167,Place
+56,Harry Styles,Redditch,52.3065,-1.9457,Place
 57,Queen,London,51.50722,-0.1275,Place
 58,Sam Smith,London,51.50722,-0.1275,Place
 59,One Direction,London,51.50722,-0.1275,Place
@@ -80,7 +80,7 @@ Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
 78,Michael Jackson,"Gary, Indiana",41.59056,-87.34694,Place
 79,Sabrina Carpenter,"Quakertown, Pennsylvania",40.44056,-75.34056,Place
 80,Frank Ocean,"Long Beach, California",33.76833,-118.19556,Place
-81,Die drei ???,Sanderbusch,53.483,8.0,Place
+81,Die drei ???,Germany,51.0,9.0,Country
 82,JAŸ-Z,New York City,40.7128,-74.0061,Place
 83,A$AP Rocky,New York City,40.7128,-74.0061,Place
 84,Miley Cyrus,"Franklin, Tennessee",35.92917,-86.8575,Place
@@ -88,7 +88,7 @@ Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
 86,Marshmello,Philadelphia,39.9528,-75.1636,Place
 87,Cardi B,New York City,40.7128,-74.0061,Place
 88,Twenty One Pilots,"Columbus, Ohio",39.96222,-83.00056,Place
-89,Disney,Cape Town,-33.92528,18.42389,Place
+89,Disney,United States,40.0,-100.0,Country
 90,Arcángel,New York City,40.7128,-74.0061,Place
 91,Red Hot Chili Peppers,Los Angeles,34.05,-118.25,Place
 92,Camila Cabello,Cojímar,23.135,-82.394,Place
@@ -245,7 +245,7 @@ Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
 243,Gusttavo Lima,Presidente Olegário,-18.41778,-46.41778,Place
 244,Eladio Carrion,"Kansas City, Kansas",39.10667,-94.67639,Place
 245,Grupo Firme,Tijuana,32.525,-117.03333,Place
-246,Amitabh Bhattacharya,India,21.0,78.0,Country
+246,Amitabh Bhattacharya,Allahabad,25.43583,81.84639,Place
 247,Alicia Keys,New York City,40.7128,-74.0061,Place
 248,Kesha,Los Angeles,34.05,-118.25,Place
 249,LAUV,San Francisco,37.7775,-122.41639,Place
@@ -402,7 +402,7 @@ Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
 400,Kelly Clarkson,"Fort Worth, Texas",32.75639,-97.3325,Place
 401,The Offspring,"Garden Grove, California",33.77889,-117.96028,Place
 402,Bonez MC,Hamburg,53.55,10.0,Place
-403,Bibi Blocksberg,Suhl,50.61056,10.69306,Place
+403,Bibi Blocksberg,Germany,51.0,9.0,Country
 404,Milo j,"Morón, Buenos Aires",-34.65,-58.617,Place
 405,Jay Wheeler,"Salinas, Puerto Rico",17.977,-66.298,Place
 406,felix jaehn,Hamburg,53.55,10.0,Place
