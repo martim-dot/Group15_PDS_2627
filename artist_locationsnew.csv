@@ -1,0 +1,501 @@
+Artist ID,Artist Name,Place,Latitude,Longitude,Location Level
+0,Drake,Toronto,43.6525,-79.38167,Place
+1,Taylor Swift,"West Reading, Pennsylvania",40.33417,-75.94667,Place
+2,Bad Bunny,"Bayamón, Puerto Rico",18.38,-66.16333,Place
+3,The Weeknd,Metropolitan Toronto,43.7072,-79.3805,Place
+4,Justin Bieber,"London, Ontario",42.985,-81.24528,Place
+5,Ariana Grande,"Boca Raton, Florida",26.37778,-80.11389,Place
+6,Travis Scott,Houston,29.75667,-95.36528,Place
+7,Kanye West,Atlanta,33.74889,-84.39,Place
+8,Ed Sheeran,"Halifax, West Yorkshire",53.725,-1.863,Place
+9,Eminem,"St. Joseph, Missouri",39.75806,-94.83667,Place
+10,Rihanna,"Saint Michael, Barbados",13.11806,-59.60306,Place
+11,Billie Eilish,Los Angeles,34.05,-118.25,Place
+12,Bruno Mars,Honolulu,21.3,-157.85,Place
+13,Kendrick Lamar,"Compton, California",33.89667,-118.225,Place
+14,Post Malone,"Syracuse, New York",43.04694,-76.14444,Place
+15,J Balvin,Medellín,6.23083,-75.59056,Place
+16,Future,Atlanta,33.74889,-84.39,Place
+17,BTS,Seoul,37.56,126.99,Place
+18,Ozuna,"San Juan, Puerto Rico",18.40639,-66.06389,Place
+19,Coldplay,London,51.50722,-0.1275,Place
+20,Juice WRLD,Chicago,41.88194,-87.62778,Place
+21,Chris Brown,"Tappahannock, Virginia",37.92222,-76.86306,Place
+22,Nicki Minaj,Port of Spain,10.667,-61.517,Place
+23,Lana Del Rey,Manhattan,40.7127,-74.0059,Place
+24,David Guetta,Paris,48.8567,2.3522,Place
+25,Dua Lipa,London,51.50722,-0.1275,Place
+26,Daddy Yankee,"San Juan, Puerto Rico",18.40639,-66.06389,Place
+27,Rauw Alejandro,"San Juan, Puerto Rico",18.40639,-66.06389,Place
+28,Anuel AA,"Carolina, Puerto Rico",18.40611,-65.96722,Place
+29,XXXTENTACION,"Plantation, Florida",26.12444,-80.24944,Place
+30,Imagine Dragons,"Las Vegas, Nevada",36.16917,-115.14056,Place
+31,Lil Wayne,New Orleans,29.9761,-90.0783,Place
+32,21 Savage,Plaistow,51.5243,0.0245,Place
+33,SZA,St. Louis,38.62722,-90.19778,Place
+34,Arijit Singh,Jiaganj,24.23,88.27,Place
+35,Lady Gaga,New York City,40.7128,-74.0061,Place
+36,KAROL G,Medellín,6.23083,-75.59056,Place
+37,Lil Baby,Atlanta,33.74889,-84.39,Place
+38,Maroon 5,Los Angeles,34.05,-118.25,Place
+39,Khalid,"Fort Stewart, Georgia",31.88,-81.6075,Place
+40,Beyoncé,Houston,29.75667,-95.36528,Place
+41,Maluma,Medellín,6.23083,-75.59056,Place
+42,Feid,Medellín,6.23083,-75.59056,Place
+43,Calvin Harris,Dumfries,55.07,-3.603,Place
+44,Myke Towers,"Río Piedras, Puerto Rico",18.39556,-66.04583,Place
+45,Linkin Park,"Agoura Hills, California",34.15333,-118.76167,Place
+46,Peso Pluma,Zapopan,20.717,-103.4,Place
+47,J. Cole,Frankfurt,50.11056,8.68222,Place
+48,Lil Uzi Vert,Philadelphia,39.9528,-75.1636,Place
+49,Sia,Adelaide,-34.9275,138.6,Place
+50,Doja Cat,Los Angeles,34.05,-118.25,Place
+51,Shakira,Barranquilla,10.98333,-74.80194,Place
+52,Morgan Wallen,"Sneedville, Tennessee",36.53194,-83.21417,Place
+53,Young Thug,,,,
+54,Farruko,"Bayamón, Puerto Rico",18.38,-66.16333,Place
+55,Shawn Mendes,Toronto,43.6525,-79.38167,Place
+56,Harry Styles,Redditch,52.3065,-1.9457,Place
+57,Queen,London,51.50722,-0.1275,Place
+58,Sam Smith,London,51.50722,-0.1275,Place
+59,One Direction,London,51.50722,-0.1275,Place
+60,Metro Boomin,St. Louis,38.62722,-90.19778,Place
+61,Olivia Rodrigo,"Murrieta, California",33.56944,-117.2025,Place
+62,Adele,London,51.50722,-0.1275,Place
+63,Pritam,Calcutta,22.5675,88.37,Place
+64,Katy Perry,"Santa Barbara, California",34.417,-119.7,Place
+65,Gunna,"College Park, Georgia",33.6175,-84.4675,Place
+66,Arctic Monkeys,Sheffield,53.38083,-1.47028,Place
+67,Fuerza Regida,"San Bernardino, California",34.10417,-117.29222,Place
+68,Junior H,Guanajuato,21.017,-101.267,Place
+69,"Tyler, The Creator","Hawthorne, California",33.91722,-118.34861,Place
+70,Selena Gomez,"Grand Prairie, Texas",32.71528,-96.96611,Place
+71,Ty Dolla $ign,Los Angeles,34.05,-118.25,Place
+72,The Beatles,Liverpool,53.4072,-2.9917,Place
+73,Pitbull,Miami,25.77417,-80.19361,Place
+74,Nicky Jam,"Lawrence, Massachusetts",42.70694,-71.16361,Place
+75,Playboi Carti,Atlanta,33.74889,-84.39,Place
+76,Halsey,"Edison, New Jersey",40.5274,-74.3933,Place
+77,Wiz Khalifa,"Minot, North Dakota",48.2376139,-101.2790056,Place
+78,Michael Jackson,"Gary, Indiana",41.59056,-87.34694,Place
+79,Sabrina Carpenter,"Quakertown, Pennsylvania",40.44056,-75.34056,Place
+80,Frank Ocean,"Long Beach, California",33.76833,-118.19556,Place
+81,Die drei ???,Germany,51.0,9.0,Creator Country
+82,JAŸ-Z,New York City,40.7128,-74.0061,Place
+83,A$AP Rocky,New York City,40.7128,-74.0061,Place
+84,Miley Cyrus,"Franklin, Tennessee",35.92917,-86.8575,Place
+85,The Chainsmokers,New York City,40.7128,-74.0061,Place
+86,Marshmello,Philadelphia,39.9528,-75.1636,Place
+87,Cardi B,New York City,40.7128,-74.0061,Place
+88,Twenty One Pilots,"Columbus, Ohio",39.96222,-83.00056,Place
+89,Disney,United States,40.0,-100.0,Creator Country
+90,Arcángel,New York City,40.7128,-74.0061,Place
+91,Red Hot Chili Peppers,Los Angeles,34.05,-118.25,Place
+92,Camila Cabello,Cojímar,23.135,-82.394,Place
+93,$uicideboy$,"New Orleans, Louisiana",29.9761,-90.0783,Place
+94,OneRepublic,"Colorado Springs, Colorado",38.85778,-104.60583,Place
+95,Avicii,Stockholm,59.32944,18.06861,Place
+96,Diplo,"Tupelo, Mississippi",34.25972,-88.72583,Place
+97,Snoop Dogg,"Long Beach, California",33.76833,-118.19556,Place
+98,Romeo Santos,New York City,40.7128,-74.0061,Place
+99,50 Cent,New York City,40.7128,-74.0061,Place
+100,Natanael Cano,Hermosillo,29.09889,-110.95417,Place
+101,YoungBoy Never Broke Again,"Baton Rouge, Louisiana",30.4475,-91.17861,Place
+102,Mac Miller,Pittsburgh,40.43972,-79.97639,Place
+103,DaBaby,Cleveland,41.4992,-81.6947,Place
+104,Don Toliver,Houston,29.75667,-95.36528,Place
+105,Zach Bryan,Yokosuka,35.2815,139.672083,Place
+106,Kygo,Singapore,1.283,103.833,Place
+107,Sech,Río Abajo,9.01944,-79.50139,Place
+108,The Neighbourhood,"Newbury Park, California",34.18417,-118.90972,Place
+109,Quavo,"Athens, Georgia",33.95,-83.383,Place
+110,Henrique & Juliano,Palmeirópolis,-13.067,-48.367,Place
+111,Luke Combs,"Huntersville, North Carolina",35.40611,-80.87167,Place
+112,Elton John,Pinner,51.5932,-0.3894,Place
+113,Manuel Turizo,Montería,8.75,-75.883,Place
+114,Trippie Redd,"Canton, Ohio",40.79861,-81.375,Place
+115,Tate McRae,Calgary,51.0475,-114.0625,Place
+116,Lil Peep,"Allentown, Pennsylvania",40.60167,-75.47722,Place
+117,Metallica,Los Angeles,34.05,-118.25,Place
+118,Don Omar,"Santurce, San Juan, Puerto Rico",18.44667,-66.06889,Place
+119,USHER,Dallas,32.77917,-96.80889,Place
+120,Charlie Puth,Rumson,40.37194,-73.99944,Place
+121,Justin Timberlake,"Memphis, Tennessee",35.14611,-90.05194,Place
+122,Tiësto,Breda,51.58889,4.77583,Place
+123,Sean Paul,"Kingston, Jamaica",17.97139,-76.79306,Place
+124,Tyga,"Compton, California",33.89667,-118.225,Place
+125,Kali Uchis,,,,
+126,Kodak Black,"Pompano Beach, Florida",26.23472,-80.12556,Place
+127,Jason Derulo,"Miramar, Florida",25.97667,-80.32306,Place
+128,BLACKPINK,Seoul,37.56,126.99,Place
+129,JHAYCO,Río Piedras,18.39556,-66.04583,Place
+130,Bebe Rexha,New York City,40.7128,-74.0061,Place
+131,Daft Punk,Paris,48.8567,2.3522,Place
+132,Luis Miguel,San Juan,18.40639,-66.06389,Place
+133,Demi Lovato,"Albuquerque, New Mexico",35.08444,-106.65167,Place
+134,Akon,St. Louis,38.62722,-90.19778,Place
+135,AC/DC,Sydney,-33.86778,151.21,Place
+136,Sebastian Yatra,Medellín,6.23083,-75.59056,Place
+137,Carín León,Hermosillo,29.09889,-110.95417,Place
+138,Alan Walker,Northampton,52.2303748,-0.8937527,Place
+139,A Boogie Wit da Hoodie,The Bronx,40.83722,-73.88611,Place
+140,Fleetwood Mac,London,51.50722,-0.1275,Place
+141,Hozier,"Newcastle, County Wicklow",53.0692,-6.0621,Place
+142,Ellie Goulding,Hereford,52.056,-2.716,Place
+143,Radiohead,Abingdon,51.67167,-1.27833,Place
+144,Big Sean,"Santa Monica, California",34.02194,-118.48139,Place
+145,Flo Rida,"Miami Gardens, Florida",25.94194,-80.25639,Place
+146,P!nk,"Doylestown, Pennsylvania",40.31278,-75.12889,Place
+147,Nirvana,"Aberdeen, Washington",46.95861,-123.81056,Place
+148,Pop Smoke,Brooklyn,40.65,-73.95,Place
+149,Britney Spears,"McComb, Mississippi",31.2444722,-90.4715917,Place
+150,James Arthur,"Middlesbrough, North Yorkshire",54.57611,-1.23472,Place
+151,Tory Lanez,Brampton,43.68833,-79.76083,Place
+152,Pharrell Williams,"Virginia Beach, Virginia",36.85,-75.97778,Place
+153,DJ Snake,Paris,48.8567,2.3522,Place
+154,Daniel Caesar,"Scarborough, Ontario",43.75583,-79.23083,Place
+155,Black Eyed Peas,,,,
+156,Swae Lee,"Inglewood, California",33.9575,-118.34611,Place
+157,Shreya Ghoshal,Berhampore,24.1,88.25,Place
+158,Duki,Buenos Aires,-34.60389,-58.38139,Place
+159,Bizarrap,Ramos Mejía,-34.65,-58.567,Place
+160,Migos,"Lawrenceville, Georgia",33.95222,-83.99333,Place
+161,The Kid LAROI,Sydney,-33.86778,151.21,Place
+162,Marília Mendonça,Cristianópolis,-17.19889,-48.69806,Place
+163,Anitta,Rio de Janeiro,-22.91111,-43.20556,Place
+164,Green Day,"Rodeo, California",38.03306,-122.26694,Place
+165,Lil Durk,Chicago,41.88194,-87.62778,Place
+166,Polo G,Chicago,41.88194,-87.62778,Place
+167,A.R. Rahman,Madras,13.0825,80.275,Place
+168,G-Eazy,"Oakland, California",37.80444,-122.27083,Place
+169,Kid Cudi,Cleveland,41.4992,-81.6947,Place
+170,Justin Quiles,"Bridgeport, Connecticut",41.18639,-73.19556,Place
+171,Bob Marley & The Wailers,"Kingston, Jamaica",17.97139,-76.79306,Place
+172,Stray Kids,Seoul,37.56,126.99,Place
+173,Anirudh Ravichander,Chennai,13.0825,80.275,Place
+174,Ne-Yo,"Camden, Arkansas",33.58444,-92.83417,Place
+175,Gucci Mane,"Bessemer, Alabama",33.37111,-86.97278,Place
+176,ROSALÍA,Sant Cugat del Vallès,41.467,2.083,Place
+177,Charli xcx,Cambridge,52.205,0.1225,Place
+178,Joji,Osaka,34.69389,135.50222,Place
+179,Fall Out Boy,"Wilmette, Illinois",42.07722,-87.72361,Place
+180,PARTYNEXTDOOR,Mississauga,43.6,-79.65,Place
+181,Jorge & Mateus,Itumbiara,-18.41667,-49.21667,Place
+182,Offset,"Lawrenceville, Georgia",33.95222,-83.99333,Place
+183,Panic! At The Disco,,,,
+184,Tame Impala,Perth,-32.0,115.9,Place
+185,Quevedo,Madrid,40.4169,-3.7033,Place
+186,Morat,Bogotá,4.71111,-74.07222,Place
+187,Zara Larsson,Solna,59.35,18.0,Place
+188,Tito Double P,Tepic,21.50833,-104.89306,Place
+189,Jul,Marseille,43.2964,5.37,Place
+190,2Pac,Manhattan,40.7127,-74.0059,Place
+191,Gorillaz,London,51.50722,-0.1275,Place
+192,Lewis Capaldi,Glasgow,55.86111,-4.25,Place
+193,Grupo Frontera,"Edinburg, Texas",26.30417,-98.16389,Place
+194,Camilo,Medellín,6.23083,-75.59056,Place
+195,Lenny Tavárez,San Juan,18.40639,-66.06389,Place
+196,2 Chainz,"College Park, Georgia",33.6175,-84.4675,Place
+197,NF,"Gladwin, Michigan",43.98306,-84.48972,Place
+198,Bryson Tiller,"Louisville, Kentucky",38.25611,-85.75139,Place
+199,Rels B,Palma de Mallorca,39.567,2.65,Place
+200,Roddy Ricch,"Compton, California",33.89667,-118.225,Place
+201,Guns N' Roses,Los Angeles,34.05,-118.25,Place
+202,Mariah Carey,"Huntington, New York",40.86,-73.35222,Place
+203,Noah Kahan,"Strafford, Vermont",43.87,-72.37722,Place
+204,Megan Thee Stallion,San Antonio,29.425,-98.4939,Place
+205,Christian Nodal,Caborca,30.717,-112.15,Place
+206,Brent Faiyaz,"Columbia, Maryland",39.20361,-76.85694,Place
+207,Martin Garrix,Amstelveen,52.3,4.85,Place
+208,Banda MS de Sergio Lizárraga,,,,
+209,Pink Floyd,London,51.50722,-0.1275,Place
+210,mgk,Houston,29.75667,-95.36528,Place
+211,Wisin & Yandel,Cayey,18.11167,-66.16583,Place
+212,Dr. Dre,"Compton, California",33.89667,-118.225,Place
+213,Mora,"San Juan, Puerto Rico",18.40639,-66.06389,Place
+214,Cigarettes After Sex,"El Paso, Texas",31.75917,-106.48861,Place
+215,Childish Gambino,Edwards Air Force Base,34.90556,-117.88361,Place
+216,Wisin,Cayey,18.11167,-66.16583,Place
+217,Major Lazer,Los Angeles,34.05,-118.25,Place
+218,John Mayer,"Bridgeport, Connecticut",41.18639,-73.19556,Place
+219,Miguel,Lynwood,33.92472,-118.20194,Place
+220,Lil Nas X,Atlanta,33.74889,-84.39,Place
+221,System Of A Down,"Glendale, California",34.14611,-118.255,Place
+222,Logic,"Rockville, Maryland",39.08,-77.14278,Place
+223,ABBA,Stockholm,59.32944,18.06861,Place
+224,Becky G,"Inglewood, California",33.9575,-118.34611,Place
+225,Yandel,,,,
+226,Enrique Iglesias,Madrid,40.4169,-3.7033,Place
+227,Lil Yachty,"Mableton, Georgia",33.81833,-84.57611,Place
+228,Luis R Conriquez,Caborca,30.717,-112.15,Place
+229,Zion & Lennox,"Carolina, Puerto Rico",18.40611,-65.96722,Place
+230,5 Seconds of Summer,Sydney,-33.86778,151.21,Place
+231,Jack Harlow,"Louisville, Kentucky",38.25611,-85.75139,Place
+232,TWICE,Seoul,37.56,126.99,Place
+233,Ñengo Flow,"Río Piedras, Puerto Rico",18.39556,-66.04583,Place
+234,Ava Max,Milwaukee,43.05,-87.95,Place
+235,ZAYN,Bradford,53.79444,-1.75194,Place
+236,Michael Bublé,Burnaby,49.267,-122.967,Place
+237,Macklemore,Seattle,47.60389,-122.33,Place
+238,Anne-Marie,East Tilbury,51.4657,0.4294,Place
+239,The Rolling Stones,London,51.50722,-0.1275,Place
+240,Frank Sinatra,"Hoboken, New Jersey",40.745,-74.0325,Place
+241,Robin Schulz,Osnabrück,52.283,8.05,Place
+242,Bryant Myers,Carolina,18.40611,-65.96722,Place
+243,Gusttavo Lima,Presidente Olegário,-18.41778,-46.41778,Place
+244,Eladio Carrion,"Kansas City, Kansas",39.10667,-94.67639,Place
+245,Grupo Firme,Tijuana,32.525,-117.03333,Place
+246,Amitabh Bhattacharya,Lucknow,26.85,80.95,Place
+247,Alicia Keys,New York City,40.7128,-74.0061,Place
+248,Kesha,Los Angeles,34.05,-118.25,Place
+249,LAUV,San Francisco,37.7775,-122.41639,Place
+250,Madonna,"Bay City, Michigan",43.595,-83.88861,Place
+251,Reik,Mexicali,32.66333,-115.46778,Place
+252,John Legend,,,,
+253,Meghan Trainor,,,,
+254,Lil Tecca,,,,
+255,Lorde,,,,
+256,MC Ryan SP,,,,
+257,Chris Stapleton,,,,
+258,French Montana,,,,
+259,Melanie Martinez,,,,
+260,Elvis Presley,,,,
+261,Rick Ross,,,,
+262,Cris MJ,,,,
+263,Zedd,,,,
+264,Paramore,,,,
+265,Chance the Rapper,,,,
+266,Ninho,,,,
+267,blackbear,,,,
+268,Creedence Clearwater Revival,,,,
+269,T-Pain,,,,
+270,Jung Kook,,,,
+271,Skrillex,,,,
+272,DJ Khaled,,,,
+273,Wizkid,,,,
+274,Oasis,,,,
+275,Christina Aguilera,,,,
+276,Slipknot,,,,
+277,Irshad Kamil,,,,
+278,Little Mix,,,,
+279,Beéle,,,,
+280,The Notorious B.I.G.,,,,
+281,Mitski,,,,
+282,Tainy,,,,
+283,Zé Neto & Cristiano,Not found,,,No page
+284,Rammstein,,,,
+285,Labrinth,,,,
+286,Chencho Corleone,,,,
+287,Darell,,,,
+288,Bon Jovi,,,,
+289,The Killers,,,,
+290,blink-182,,,,
+291,Summer Walker,,,,
+292,Jhené Aiko,,,,
+293,Kehlani,,,,
+294,Clean Bandit,,,,
+295,David Bowie,,,,
+296,U2,,,,
+297,Aventura,,,,
+298,Foo Fighters,,,,
+299,The 1975,,,,
+300,Maria Becerra,,,,
+301,Plan B,,,,
+302,Steve Lacy,,,,
+303,De La Ghetto,,,,
+304,Troye Sivan,,,,
+305,Conan Gray,,,,
+306,Ludacris,,,,
+307,Burna Boy,,,,
+308,Danny Ocean,,,,
+309,Meek Mill,,,,
+310,My Chemical Romance,,,,
+311,Alessia Cara,,,,
+312,Vishal-Shekhar,,,,
+313,Paulo Londra,,,,
+314,La Arrolladora Banda El Limón De Rene Camacho,,,,
+315,Yeat,,,,
+316,Matheus & Kauan,,,,
+317,Alok,,,,
+318,Bring Me The Horizon,,,,
+319,Central Cee,,,,
+320,League of Legends,,,,
+321,Mac DeMarco,,,,
+322,Benson Boone,,,,
+323,Dalex,,,,
+324,Nickelback,,,,
+325,Marc Anthony,,,,
+326,Maná,,,,
+327,Led Zeppelin,,,,
+328,Måneskin,,,,
+329,Florida Georgia Line,,,,
+330,Luis Fonsi,,,,
+331,RAYE,,,,
+332,Neton Vega,,,,
+333,Gracie Abrams,,,,
+334,Timbaland,,,,
+335,Jeremih,,,,
+336,The Lumineers,,,,
+337,Oscar Maydon,,,,
+338,Anderson .Paak,,,,
+339,Chase Atlantic,,,,
+340,Julión Álvarez y su Norteño Banda,,,,
+341,Prince Royce,,,,
+342,Bastille,,,,
+343,Sfera Ebbasta,,,,
+344,Florence + The Machine,,,,
+345,YG,,,,
+346,Alejandro Sanz,,,,
+347,Lil Tjay,,,,
+348,GIVĒON,,,,
+349,Billy Joel,,,,
+350,Luke Bryan,,,,
+351,Muse,,,,
+352,Jonas Blue,,,,
+353,Teddy Swims,,,,
+354,Juanes,,,,
+355,Jennifer Lopez,,,,
+356,Cartel De Santa,,,,
+357,T.I.,,,,
+358,Gabito Ballesteros,,,,
+359,El Alfa,,,,
+360,Alka Yagnik,,,,
+361,Blessd,,,,
+362,NATTI NATASHA,,,,
+363,Bruce Springsteen,,,,
+364,Alfredo Olivas,,,,
+365,Jonas Brothers,,,,
+366,Hans Zimmer,,,,
+367,Julia Michaels,,,,
+368,Deftones,,,,
+369,Clairo,,,,
+370,Whitney Houston,,,,
+371,Tove Lo,,,,
+372,DJ Luian,,,,
+373,Amy Winehouse,,,,
+374,TV Girl,,,,
+375,Tanishk Bagchi,,,,
+376,Dave,,,,
+377,Avril Lavigne,,,,
+378,Lost Frequencies,,,,
+379,Kings of Leon,,,,
+380,Joan Sebastian,,,,
+381,Alejandro Fernández,,,,
+382,Glass Animals,,,,
+383,Sachin-Jigar,,,,
+384,Fetty Wap,,,,
+385,NAV,,,,
+386,Jack Johnson,,,,
+387,SEVENTEEN,,,,
+388,The Script,,,,
+389,TINI,,,,
+390,Backstreet Boys,,,,
+391,Jimin,,,,
+392,Mambo Kingz,Not found,,,No page
+393,NLE Choppa,,,,
+394,GIMS,,,,
+395,Calibre 50,,,,
+396,Chappell Roan,,,,
+397,Stevie Wonder,,,,
+398,Juicy J,,,,
+399,Mark Ronson,,,,
+400,Kelly Clarkson,,,,
+401,The Offspring,,,,
+402,Bonez MC,,,,
+403,Bibi Blocksberg,,,,
+404,Milo j,,,,
+405,Jay Wheeler,,,,
+406,felix jaehn,,,,
+407,Niall Horan,,,,
+408,6ix9ine,,,,
+409,Nate Dogg,,,,
+410,Noriel,,,,
+411,Vicente Fernández,,,,
+412,Three Days Grace,,,,
+413,Aerosmith,,,,
+414,Bee Gees,,,,
+415,Udit Narayan,,,,
+416,Piso 21,,,,
+417,Rod Wave,,,,
+418,Vance Joy,,,,
+419,Bon Iver,,,,
+420,Eslabon Armado,,,,
+421,JENNIE,,,,
+422,Russ,,,,
+423,Rae Sremmurd,,,,
+424,Jess Glynne,,,,
+425,The Smiths,,,,
+426,Eagles,,,,
+427,The Police,,,,
+428,Phil Collins,,,,
+429,The Strokes,,,,
+430,Atif Aslam,,,,
+431,Ovy On The Drums,,,,
+432,Olivia Dean,,,,
+433,Dire Straits,,,,
+434,NewJeans,,,,
+435,Avenged Sevenfold,,,,
+436,Ricardo Arjona,,,,
+437,Los Ángeles Azules,,,,
+438,Rex Orange County,,,,
+439,ScHoolboy Q,,,,
+440,6LACK,,,,
+441,Disclosure,,,,
+442,Brytiago,,,,
+443,Alesso,,,,
+444,RAF Camora,,,,
+445,Nelly,,,,
+446,Mumford & Sons,,,,
+447,Kumaar,,,,
+448,Pearl Jam,,,,
+449,Zion,,,,
+450,Ryan Castro,,,,
+451,Nelly Furtado,,,,
+452,Wesley Safadão,,,,
+453,Disturbed,,,,
+454,H.E.R.,,,,
+455,Rita Ora,,,,
+456,Kevin Gates,,,,
+457,beabadoobee,,,,
+458,Karan Aujla,,,,
+459,Céline Dion,,,,
+460,Bryan Adams,,,,
+461,ENHYPEN,,,,
+462,Dominic Fike,,,,
+463,Ana Castela,,,,
+464,LANY,,,,
+465,Johnny Cash,,,,
+466,B.o.B,,,,
+467,Jason Aldean,,,,
+468,Luan Santana,,,,
+469,KHEA,,,,
+470,Maiara & Maraisa,,,,
+471,Mc IG,,,,
+472,Tiago PZK,,,,
+473,Tom Odell,,,,
+474,Macklemore & Ryan Lewis,,,,
+475,Thomas Rhett,,,,
+476,MØ,,,,
+477,Five Finger Death Punch,,,,
+478,Kane Brown,,,,
+479,Laufey,,,,
+480,Grupo Menos É Mais,,,,
+481,Nicki Nicole,,,,
+482,Moneybagg Yo,,,,
+483,Magenta,Not found,,,No page
+484,Ryan Lewis,,,,
+485,Morad,,,,
+486,Calum Scott,,,,
+487,TOMORROW X TOGETHER,,,,
+488,Grupo Marca Registrada,,,,
+489,benny blanco,,,,
+490,JID,,,,
+491,YNW Melly,,,,
+493,Los Temerarios,,,,
+492,Juan Gabriel,,,,
+494,Jason Mraz,,,,
+495,The Cure,,,,
+496,The Marías,,,,
+497,Limp Bizkit,,,,
+498,Korn,,,,
+499,Omar Courtz,,,,
