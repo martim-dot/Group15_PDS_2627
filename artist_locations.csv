@@ -62,7 +62,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 60,Metro Boomin,Metro Boomin,St. Louis,38.62722,-90.19778,Place
 61,Olivia Rodrigo,Olivia Rodrigo,"Murrieta, California",33.56944,-117.2025,Place
 62,Adele,Adele,London,51.50722,-0.1275,Place
-63,Pritam,,Not found,,,No page
+63,Pritam,Pritam Chakraborty,Calcutta,22.5675,88.37,Place
 64,Katy Perry,Katy Perry,"Santa Barbara, California",34.417,-119.7,Place
 65,Gunna,Gunna (rapper),"College Park, Georgia",33.6175,-84.4675,Place
 66,Arctic Monkeys,Arctic Monkeys,Sheffield,53.38083,-1.47028,Place
@@ -245,7 +245,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 243,Gusttavo Lima,Gusttavo Lima,Presidente Olegário,-18.41778,-46.41778,Place
 244,Eladio Carrion,Eladio Carrión,"Kansas City, Kansas",39.10667,-94.67639,Place
 245,Grupo Firme,Grupo Firme,Tijuana,32.525,-117.03333,Place
-246,Amitabh Bhattacharya,,Not found,,,No page
+246,Amitabh Bhattacharya,Amitabh Bhattacharya,Lucknow,26.85,80.95,Place
 247,Alicia Keys,Alicia Keys,New York City,40.7128,-74.0061,Place
 248,Kesha,Kesha,Los Angeles,34.05,-118.25,Place
 249,LAUV,Lauv,San Francisco,37.7775,-122.41639,Place
@@ -313,7 +313,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 311,Alessia Cara,Alessia Cara,Mississauga,43.6,-79.65,Place
 312,Vishal-Shekhar,Vishal–Shekhar,Mumbai,19.07611,72.8775,Place
 313,Paulo Londra,Paulo Londra,Córdoba,-31.417,-64.183,Place
-314,La Arrolladora Banda El Limón De Rene Camacho,,Not found,,,No page
+314,La Arrolladora Banda El Limón De Rene Camacho,La Arrolladora Banda El Limón,Mazatlán,23.217,-106.417,Place
 315,Yeat,Yeat,"Irvine, California",33.66944,-117.82306,Place
 316,Matheus & Kauan,Matheus & Kauan,Itapuranga,-15.56194,-49.94889,Place
 317,Alok,Alok (DJ),Goiânia,-16.667,-49.25,Place
@@ -437,7 +437,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 435,Avenged Sevenfold,Avenged Sevenfold,"Huntington Beach, California",33.69278,-118.00028,Place
 436,Ricardo Arjona,Ricardo Arjona,Jocotenango,14.58194,-90.74361,Place
 437,Los Ángeles Azules,Los Ángeles Azules,Iztapalapa,19.35833,-99.09306,Place
-438,Rex Orange County,Rex Orange County,Not found,55.0,-3.0,Country
+438,Rex Orange County,Rex Orange County,Grayshott,51.11031,-0.75437,Place
 439,ScHoolboy Q,Schoolboy Q,Wiesbaden,50.0825,8.24,Place
 440,6LACK,6lack,Baltimore,39.28944,-76.61528,Place
 441,Disclosure,Disclosure (band),Reigate,51.237,-0.206,Place
@@ -455,7 +455,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 453,Disturbed,Disturbed,"Chicago, Illinois",41.88194,-87.62778,Place
 454,H.E.R.,H.E.R.,"Vallejo, California",38.11306,-122.23583,Place
 455,Rita Ora,Rita Ora,Pristina,42.66667,21.16667,Place
-456,Kevin Gates,Kevin Gates,Not found,40.0,-100.0,Country
+456,Kevin Gates,Kevin Gates,"Baton Rouge, Louisiana",30.4475,-91.17861,Place
 457,beabadoobee,Beabadoobee,Iloilo City,10.7,122.57,Place
 458,Karan Aujla,Karan Aujla,Ludhiana district,30.883,75.85,Place
 459,Céline Dion,Celine Dion,"Charlemagne, Quebec",45.717,-73.483,Place
@@ -490,7 +490,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 488,Grupo Marca Registrada,Grupo Marca Registrada,Culiacán,24.80694,-107.39389,Place
 489,benny blanco,Benny Blanco,"Reston, Virginia",38.95889,-77.35861,Place
 490,JID,JID,Atlanta,33.74889,-84.39,Place
-491,YNW Melly,YNW Melly,Not found,40.0,-100.0,Country
+491,YNW Melly,YNW Melly,"Gifford, Florida",27.67556,-80.42528,Place
 493,Los Temerarios,Los Temerarios,"Fresnillo, Zacatecas",23.175,-102.8675,Place
 492,Juan Gabriel,Juan Gabriel,Parácuaro,19.14667,-102.21944,Place
 494,Jason Mraz,Jason Mraz,"Mechanicsville, Virginia",37.60389,-77.37222,Place
