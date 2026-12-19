@@ -81,14 +81,14 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 79,Sabrina Carpenter,Sabrina Carpenter,"Quakertown, Pennsylvania",40.44056,-75.34056,Place
 80,Frank Ocean,Frank Ocean,"Long Beach, California",33.76833,-118.19556,Place
 81,Die drei ???,,Germany,51.0,9.0,Creator Country
-82,JAŸ-Z,Jay-Z,New York City,40.7128,-74.0061,Place
+82,JAŸ-Z,,New York City,40.7128,-74.006,Place
 83,A$AP Rocky,ASAP Rocky,New York City,40.7128,-74.0061,Place
 84,Miley Cyrus,Miley Cyrus,"Franklin, Tennessee",35.92917,-86.8575,Place
 85,The Chainsmokers,The Chainsmokers,New York City,40.7128,-74.0061,Place
 86,Marshmello,Marshmello,Philadelphia,39.9528,-75.1636,Place
 87,Cardi B,Cardi B,New York City,40.7128,-74.0061,Place
 88,Twenty One Pilots,Twenty One Pilots,"Columbus, Ohio",39.96222,-83.00056,Place
-89,Disney,,United States,40.0,-100.0,Creator Country
+89,Disney,,Burbank,34.156944,-118.325,Place
 90,Arcángel,Arcángel,New York City,40.7128,-74.0061,Place
 91,Red Hot Chili Peppers,Red Hot Chili Peppers,Los Angeles,34.05,-118.25,Place
 92,Camila Cabello,Camila Cabello,Cojímar,23.135,-82.394,Place
@@ -282,7 +282,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 280,The Notorious B.I.G.,The Notorious B.I.G.,New York City,40.7128,-74.0061,Place
 281,Mitski,Mitski,Mie Prefecture,34.7,136.5,Place
 282,Tainy,Tainy,"San Juan, Puerto Rico",18.40639,-66.06389,Place
-283,Zé Neto & Cristiano,,Not found,,,No page
+283,Zé Neto & Cristiano,,São José do Rio Preto,-20.8197,-49.3794,Place
 284,Rammstein,Rammstein,Berlin,52.52,13.405,Place
 285,Labrinth,Labrinth,Hackney,51.55,-0.05833,Place
 286,Chencho Corleone,Chencho Corleone,Guayama,17.97417,-66.11,Place
@@ -319,7 +319,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 317,Alok,Alok (DJ),Goiânia,-16.667,-49.25,Place
 318,Bring Me The Horizon,Bring Me the Horizon,Sheffield,53.38083,-1.47028,Place
 319,Central Cee,Central Cee,Notting Hill,51.5096,-0.2043,Place
-320,League of Legends,,United States,40.0,-100.0,Creator Country
+320,League of Legends,,"Santa Monica, California",34.021944,-118.481389,Place
 321,Mac DeMarco,Mac DeMarco,"Duncan, British Columbia",48.7786,-123.7081,Place
 322,Benson Boone,Benson Boone,"Monroe, Washington",47.85778,-121.98833,Place
 323,Dalex,Dalex,Philadelphia,39.9528,-75.1636,Place
@@ -391,7 +391,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 389,TINI,Tini (singer),Buenos Aires,-34.60389,-58.38139,Place
 390,Backstreet Boys,Backstreet Boys,"Orlando, Florida",28.54222,-81.37917,Place
 391,Jimin,Jimin,Busan,35.18,129.075,Place
-392,Mambo Kingz,,Not found,,,No page
+392,Mambo Kingz,,San Juan,18.4663,-66.1057,Place
 393,NLE Choppa,NLE Choppa,"Memphis, Tennessee",35.14611,-90.05194,Place
 394,GIMS,Gims,Kinshasa,-4.32194,15.31194,Place
 395,Calibre 50,Calibre 50,Mazatlán,23.217,-106.417,Place
@@ -402,7 +402,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 400,Kelly Clarkson,Kelly Clarkson,"Fort Worth, Texas",32.75639,-97.3325,Place
 401,The Offspring,The Offspring,"Garden Grove, California",33.77889,-117.96028,Place
 402,Bonez MC,Bonez MC,Hamburg,53.55,10.0,Place
-403,Bibi Blocksberg,,Germany,51.0,9.0,Creator Country
+403,Bibi Blocksberg,,Berlin,52.52,13.405,Place
 404,Milo j,Milo J,"Morón, Buenos Aires",-34.65,-58.617,Place
 405,Jay Wheeler,Jay Wheeler,"Salinas, Puerto Rico",17.977,-66.298,Place
 406,felix jaehn,Felix Jaehn,Hamburg,53.55,10.0,Place
@@ -413,7 +413,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 411,Vicente Fernández,Vicente Fernández,Guadalajara,20.67667,-103.3475,Place
 412,Three Days Grace,Three Days Grace,"Norwood, Ontario",44.35306,-78.01833,Place
 413,Aerosmith,Aerosmith,Boston,42.36028,-71.05778,Place
-414,Bee Gees,Bee Gees,Not found,55.0,-3.0,Country
+414,Bee Gees,Bee Gees,Chorlton-cum-Hardy,53.442,-2.277,Place
 415,Udit Narayan,Udit Narayan,Supaul district,25.93,86.25,Place
 416,Piso 21,Piso 21,Medellín,6.23083,-75.59056,Place
 417,Rod Wave,Rod Wave,"St. Petersburg, Florida",27.82222,-82.67056,Place
@@ -446,7 +446,7 @@ Artist ID,Artist Name,Wikipedia Page,Place,Latitude,Longitude,Location Level
 444,RAF Camora,RAF Camora,Vevey,46.467,6.85,Place
 445,Nelly,Nelly,"Austin, Texas",30.26722,-97.74306,Place
 446,Mumford & Sons,Mumford & Sons,London,51.50722,-0.1275,Place
-447,Kumaar,Kumaar,Not found,21.0,78.0,Country
+447,Kumaar,Kumaar,Jalandhar,31.326015,75.57618,Place
 448,Pearl Jam,Pearl Jam,Seattle,47.60389,-122.33,Place
 449,Zion,Zion & Lennox,"Carolina, Puerto Rico",18.40611,-65.96722,Place
 450,Ryan Castro,Ryan Castro,"Bello, Antioquia",6.333,-75.567,Place
