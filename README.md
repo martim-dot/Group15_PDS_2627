@@ -50,16 +50,16 @@ The work follows a full Data Science workflow and is organised in the three part
 
    | Package | Version |
    |---|---|
-   | pandas | 3.0.5 |
-   | numpy | 2.5.2 |
-   | matplotlib | 3.11.1 |
+   | pandas | 3.0.6 |
+   | numpy | 2.5.3 |
+   | matplotlib | 3.11.2 |
    | seaborn | 0.13.2 |
    | plotly | 7.1.0 |
-   | geopandas | 1.2.0 |
-   | folium | 0.20.0 |
+   | geopandas | 1.2.1 |
+   | folium | 1.0.0 |
    | mapclassify | 2.11.0 |
-   | selenium | 4.47.0 |
-   | beautifulsoup4 | 4.15.0 |
+   | selenium | 4.53.0 |
+   | beautifulsoup4 | 4.12.3 |
 
 2. Keep all the CSV files and the `naturalearth_lowres/` folder **in the same folder as the notebook**.
 3. Run all cells from top to bottom (*Kernel → Restart & Run All*).
