@@ -22,7 +22,7 @@ The work follows a full Data Science workflow and is organised in the three part
 
 1. **Data Wrangling and Analysis:** cleaning the dataset and answering questions 1 to 5.
 2. **Advanced Topic, Interactive Maps:** scraping each artist's birthplace or origin from Wikipedia (starting from the Main Page) and building interactive world maps.
-3. **Data Science in Action:** new variables, an analytical deep dive and external data (Grammy and Latin Grammy winners, also scraped from Wikipedia).
+3. **Data Science in Action:** new variables, a Peer Score, external data (Grammy and Latin Grammy winners, also scraped from Wikipedia) and an analysis of music scenes.
 
 ---
 
@@ -50,16 +50,16 @@ The work follows a full Data Science workflow and is organised in the three part
 
    | Package | Version |
    |---|---|
-   | pandas | 3.0.6 |
-   | numpy | 2.5.3 |
-   | matplotlib | 3.11.2 |
+   | pandas | 3.0.5 |
+   | numpy | 2.5.2 |
+   | matplotlib | 3.11.1 |
    | seaborn | 0.13.2 |
    | plotly | 7.1.0 |
-   | geopandas | 1.2.1 |
-   | folium | 1.0.0 |
+   | geopandas | 1.2.0 |
+   | folium | 0.20.0 |
    | mapclassify | 2.11.0 |
-   | selenium | 4.53.0 |
-   | beautifulsoup4 | 4.12.3 |
+   | selenium | 4.47.0 |
+   | beautifulsoup4 | 4.15.0 |
 
 2. Keep all the CSV files and the `naturalearth_lowres/` folder **in the same folder as the notebook**.
 3. Run all cells from top to bottom (*Kernel → Restart & Run All*).
@@ -89,7 +89,7 @@ The work follows a full Data Science workflow and is organised in the three part
 - **Missing `Sex`:** all 22 missing values belong to groups, so they were assigned to a new category, `Band`, instead of the most frequent value.
 - **Misspelling:** the genre `Sertanjeo` (9 Brazilian, Portuguese-speaking artists) was corrected to `Sertanejo`.
 - **Inconsistent country:** `Scotland` (Calvin Harris and Lewis Capaldi) was merged into `United Kingdom`, since every other British artist is listed that way.
-- **Data types:** `category`, `int16`, `float32` and `datetime64` were applied, reducing memory use by about **64%** (89.1 KB → 32.3 KB).
+- **Data types:** `category`, `int16`, `float32` and `datetime64` were applied, reducing memory use by about **75%** (229.8 KB → 56.3 KB).
 
 ### 2. Web scraping (Selenium + BeautifulSoup)
 Starting from the Wikipedia Main Page and its search bar, the scraper:
@@ -118,10 +118,10 @@ Result: an exact place was found for **491 of the 500 entries**. Kumaar and the 
 
 - **Profile of the Top 500:** Hip-Hop is the most common genre (115 artists), followed by Pop (102). The United States is the most common country (265 artists) and English, Spanish and Portuguese are the top 3 languages.
 - **Out-of-date data:** 10 artists were last updated on 1 July 2025 and need an update (e.g. Quavo, Elvis Presley, SEVENTEEN).
-- **Career length does not mean more streams** (Spearman ≈ 0). Newer artists accumulate streams much faster: about 1,500M per year for careers under 10 years, against about 180M for careers of 40+ years. Counting only the streaming years reduces, but does not remove, this gap.
+- **Career length does not mean more streams** (Spearman ≈ 0). Newer artists accumulate streams much faster: about 1500 million per year for careers under 10 years, against about 180 million for careers of 40 or more years. Counting only the streaming years reduces, but does not remove, this gap.
 - **Collaborations matter:** the typical solo artist gets about 61% of their streams from collaborations, against 8% for groups. Most artists collaborate more as guests than as hosts.
 - **Success is concentrated:** Gini index of 0.36; the top 10% of artists hold about 31% of all streams. Reggaeton and Pop are the most unequal genres.
-- **Solo artists outperform groups** (median difference of about 2,100M streams, permutation test p ≈ 0.01), but this depends on the genre: in Rock, groups have a higher median.
+- **Solo artists outperform groups** (median difference of about 2100 million streams, permutation test p ≈ 0.01), but this depends on the genre: in Rock, groups have a higher median.
 - **Geography:** streams are concentrated in the United States and the United Kingdom. New York, London and Los Angeles are the biggest music scenes, and the top 10 scenes hold 38% of the artists.
 - **Awards:** Grammy winners have a higher median of streams and stand out more among their peers (25% have at least twice their peers' typical streams, against 11%), although this does not imply causation. R&B and Rock have the highest share of Grammy winners, while the Latin Grammys mostly reward Reggaeton and Latin artists.
 - **Overall:** the most successful artists in our data are usually solo artists who started in the streaming era and collaborate often.
